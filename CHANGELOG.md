@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.3](https://github.com/NethServer/phonehome-server/compare/v1.7.2...v1.7.3) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** update nginx docker tag to v1.31.11 ([e24f821](https://github.com/NethServer/phonehome-server/commit/e24f8218f9db7b92a55c648764d7b7571dbae02f))
+
 ## [1.7.2](https://github.com/NethServer/phonehome-server/compare/v1.7.1...v1.7.2) (2026-12-09)
 
 
