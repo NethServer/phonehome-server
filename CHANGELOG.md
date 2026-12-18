@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.7.3](https://github.com/NethServer/phonehome-server/compare/v1.7.2...v1.7.3) (2026-12-18)
+
+
+### Miscellaneous Chores
+
+* **deps:** update composer docker tag to v2.11.4 ([905e67d](https://github.com/NethServer/phonehome-server/commit/905e67de1abe4c13155c6ae5849966dd071b7bc0))
+* **deps:** update nginx docker tag to v1.31.11 ([e24f821](https://github.com/NethServer/phonehome-server/commit/e24f8218f9db7b92a55c648764d7b7571dbae02f))
+* **deps:** update php docker tag to v8.5.14 ([6addc5c](https://github.com/NethServer/phonehome-server/commit/6addc5c9c9ec98e9906ecb8d4d4c6b567188f90e))
+
 ## [1.7.2](https://github.com/NethServer/phonehome-server/compare/v1.7.1...v1.7.2) (2026-12-09)
 
 
