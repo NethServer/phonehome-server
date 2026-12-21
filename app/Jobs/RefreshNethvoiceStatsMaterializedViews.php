@@ -25,6 +25,7 @@ class RefreshNethvoiceStatsMaterializedViews implements ShouldQueue
         'nethvoice_devices_by_type',
         'nethvoice_physical_devices_by_vendor',
         'nethvoice_physical_devices_by_model',
+        'nethvoice_fact_breakdowns',
         'nethvoice_proxy_installations',
         'nethvoice_version_stats',
         'nethvoice_country_stats',
