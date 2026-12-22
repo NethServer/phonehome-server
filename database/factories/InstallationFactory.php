@@ -3,10 +3,11 @@
 namespace Database\Factories;
 
 use App\Models\Country;
+use App\Models\Installation;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
- * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Installation>
+ * @extends Factory<Installation>
  */
 class InstallationFactory extends Factory
 {
@@ -55,6 +56,25 @@ class InstallationFactory extends Factory
                     ],
                 ],
             ];
+        });
+    }
+
+    /**
+     * Add a NethVoice module with the given facts to a nethserver 8 installation.
+     *
+     * @param  array<string, mixed>  $facts
+     */
+    public function withNethvoice(array $facts = []): static
+    {
+        return $this->state(function (array $attributes) use ($facts) {
+            $data = $attributes['data'];
+            $data['facts']['modules'][] = array_merge([
+                'id' => 'nethvoice1',
+                'module' => 'nethvoice',
+                'version' => fake()->numerify('#.#.#'),
+            ], $facts);
+
+            return ['data' => $data];
         });
     }
 
