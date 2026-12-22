@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.1](https://github.com/NethServer/phonehome-server/compare/v1.8.0...v1.8.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* breaking the validation chain of the core version ([3c7d8ed](https://github.com/NethServer/phonehome-server/commit/3c7d8ed655359a40d2de165cc44d87a3f1679dd1))
+
 ## [1.8.0](https://github.com/NethServer/phonehome-server/compare/v1.7.3...v1.8.0) (2026-12-22)
 
 
