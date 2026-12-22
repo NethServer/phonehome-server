@@ -162,7 +162,7 @@ docker compose exec app php artisan ip-geolocation:update
 
 Nightly-refreshed `nethvoice_*` PostgreSQL materialized views expose pre-flattened phone system stats for Metabase/Grafana without live JSONB unpacking. The views are created by a migration and refreshed by `App\Jobs\RefreshNethvoiceStatsMaterializedViews`, scheduled at 02:00 via `App\Console\Kernel`.
 
-The object facts, such as `nethvoice_chat_messages_last_30d`, are unnested into `nethvoice_fact_breakdowns`, one row per key, so a new key needs no migration.
+`nethvoice_installations` has one row per NethVoice instance, with its numbers, booleans and strings as columns. The object facts, such as `nethvoice_chat_messages_last_30d`, are unnested into `nethvoice_fact_breakdowns`, one row per key, so a new key needs no migration. Join the two on `installation_id` and `module_id`.
 
 To trigger a manual refresh:
 
