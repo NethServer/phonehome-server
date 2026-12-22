@@ -133,8 +133,7 @@
                   "properties": {
                     "version": {
                       "description": "Version of the software.",
-                      "type": "string",
-                      "pattern": "^\\d+\\.\\d+\\.?\\d*$"
+                      "type": "string"
                     }
                   }
                 }

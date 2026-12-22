@@ -111,7 +111,7 @@ it('can\'t accept invalid uuid', function (string $schema, string $installation,
     'hboygapeyfpavwepagyweypgadpcawyvedapwgvepiyagwdpègyawpve]',
 ]);
 
-it('can\'t accept invalid nethserver version', function (string $schema, string $version) {
+it('can\'t accept non-string nethserver version', function (string $schema, mixed $version) {
     $request = [
         '$schema' => $schema,
         'uuid' => fake()->uuid(),
@@ -133,16 +133,48 @@ it('can\'t accept invalid nethserver version', function (string $schema, string 
     $this->postJson('/api/installation', $request)
         ->assertUnprocessable()
         ->assertInvalid([
-            '/facts/nodes/1/version' => 'pattern',
+            '/facts/nodes/1/version' => 'type',
         ]);
 })->with([
     SCHEMA_2022_12,
 ])->with([
-    '8.0.a',
-    'X.Y',
-    'X',
-    '8',
-    '9.a.6',
+    8,
+    8.1,
+    null,
+]);
+
+it('accepts any nethserver version tag', function (string $schema, string $version) {
+    $installation = Installation::factory()->nethserver()->make();
+    $request = array_merge($installation->data, [
+        '$schema' => $schema,
+    ]);
+    $request['facts']['nodes'] = [
+        '1' => [
+            'distro' => [
+                'name' => 'rocky',
+                'version' => '9.1',
+            ],
+            'version' => $version,
+        ],
+    ];
+    $this->mock(GeoIpLocator::class, function (MockInterface $mock) {
+        $country = new Country([
+            'iso_code' => 'IT',
+            'names' => ['en' => 'Italy'],
+        ]);
+        $mock->shouldReceive('locate')
+            ->once()
+            ->andReturn($country);
+    });
+    $this->postJson('/api/installation', $request)
+        ->assertCreated();
+})->with([
+    SCHEMA_2022_12,
+])->with([
+    '3.26.2',
+    '3.26.2-dev.1',
+    'latest',
+    'ns8-stable',
 ]);
 
 it('saves correctly new nethserver installation', function (string $schema) {
