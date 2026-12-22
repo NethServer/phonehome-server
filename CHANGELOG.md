@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/NethServer/phonehome-server/compare/v1.7.3...v1.8.0) (2026-12-22)
+
+
+### Features
+
+* add the new nethvoice facts to the stats views ([#171](https://github.com/NethServer/phonehome-server/issues/171)) ([6cdb1be](https://github.com/NethServer/phonehome-server/commit/6cdb1be8d5e42ee1d5f28dd1df56fb40ca812791))
+
 ## [1.7.3](https://github.com/NethServer/phonehome-server/compare/v1.7.2...v1.7.3) (2026-12-18)
 
 
