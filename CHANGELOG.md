@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.2](https://github.com/NethServer/phonehome-server/compare/v1.8.1...v1.8.2) (2026-12-23)
+
+
+### Miscellaneous Chores
+
+* **deps:** update grafana/grafana docker tag to v13.4.1 ([f32b0fb](https://github.com/NethServer/phonehome-server/commit/f32b0fb39c78917705952f0471f380e0adb599dd))
+
 ## [1.8.1](https://github.com/NethServer/phonehome-server/compare/v1.8.0...v1.8.1) (2026-12-22)
 
 
