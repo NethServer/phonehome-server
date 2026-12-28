@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.8.2](https://github.com/NethServer/phonehome-server/compare/v1.8.1...v1.8.2) (2026-12-28)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([8367e1e](https://github.com/NethServer/phonehome-server/commit/8367e1e4a92974a389fc4de11dae1023ede0e5d1))
+* **deps:** update adminer docker tag to v6.3.4 ([de48d6b](https://github.com/NethServer/phonehome-server/commit/de48d6b01530fa54d59df20cd1615f3d620c2cc9))
+* **deps:** update grafana/grafana docker tag to v13.4.1 ([f32b0fb](https://github.com/NethServer/phonehome-server/commit/f32b0fb39c78917705952f0471f380e0adb599dd))
+
 ## [1.8.1](https://github.com/NethServer/phonehome-server/compare/v1.8.0...v1.8.1) (2026-12-22)
 
 
